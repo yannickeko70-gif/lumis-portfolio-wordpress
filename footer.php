@@ -60,3 +60,4 @@ document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 <?php wp_footer(); ?>
 </body>
 </html>
+<!-- LUMIS Footer v1.0 -->

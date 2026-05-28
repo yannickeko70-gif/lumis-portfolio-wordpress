@@ -42,3 +42,4 @@ class LUMIS_Nav_Walker extends Walker_Nav_Menu {
     }
 }
 ?>
+<!-- LUMIS Header v1.0 -->

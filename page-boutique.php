@@ -99,4 +99,6 @@ document.querySelectorAll('.sf-btn').forEach(btn=>{
 });
 </script>
 
+<!-- LUMIS Boutique v1.0 -->
+
 <?php get_footer(); ?>

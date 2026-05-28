@@ -94,4 +94,6 @@
   </div>
 </section>
 
+<!-- LUMIS Accueil v1.0 -->
+
 <?php get_footer(); ?>

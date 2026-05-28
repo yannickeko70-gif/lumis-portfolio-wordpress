@@ -69,4 +69,6 @@ document.querySelectorAll('.f-btn').forEach(b=>{
 });
 </script>
 
+<!-- LUMIS Portfolio v1.0 -->
+
 <?php get_footer(); ?>

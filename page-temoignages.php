@@ -34,4 +34,6 @@
   </div>
 </section>
 
+<!-- LUMIS Temoignages v1.0 -->
+
 <?php get_footer(); ?>

@@ -84,3 +84,5 @@ function lumis_register_cpt_projet() {
     ]);
 }
 add_action('init', 'lumis_register_cpt_projet');
+
+/* LUMIS functions.php v1.0 — chargement terminé */

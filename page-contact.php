@@ -52,4 +52,6 @@ if(fsubBtn){fsubBtn.addEventListener('click',()=>{
 });}
 </script>
 
+<!-- LUMIS Contact v1.0 -->
+
 <?php get_footer(); ?>

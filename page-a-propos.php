@@ -23,4 +23,6 @@
   </div>
 </section>
 
+<!-- LUMIS A-propos v1.0 -->
+
 <?php get_footer(); ?>
